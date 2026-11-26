@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/5b6a1fce-0e15-4f5d-ba9b-cd676ced336b" />## EXPERIMENT NO. 3 – STAIRCASE WIRING
+## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
 | **Name:** | Mira Aravindh K L| **Reg. No.:** |26010565 |
 |---|---|---|---|
